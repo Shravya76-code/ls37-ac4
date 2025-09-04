@@ -1,0 +1,8 @@
+print(7+9)
+print(439-7)
+print(14 * 7)
+print(4/16)
+print(56+10)
+print(73734-28445)
+print(3 * 9)
+print(9/18)
